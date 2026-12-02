@@ -1,0 +1,1 @@
+[32mINFO    [0m LoginPage:base_page.py:18 Clicked: ('id', 'login-button')
